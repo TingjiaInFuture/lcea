@@ -1,0 +1,8 @@
+.tmp_probe/
+.tmp_test_workspace/
+.pytest_cache/
+pytest-cache-files-*/
+write_probe.txt
+
+.vscode
+__pycache__
