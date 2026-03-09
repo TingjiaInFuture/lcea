@@ -1,4 +1,7 @@
-# LLM Code Edit Applier
+# lcea
+
+`lcea` is the short name for the project formerly called `llm-code-edit-applier`.
+The shorter name is used for the package and CLI command so it is easier to type and remember.
 
 This project provides:
 
@@ -46,8 +49,8 @@ python -m pytest
 After installation:
 
 ```bash
-llm-edit-applier spec
-llm-edit-applier prompt
-llm-edit-applier apply edits.txt --root .
-cat edits.txt | llm-edit-applier apply --root .
+lcea spec
+lcea prompt
+lcea apply edits.txt --root .
+cat edits.txt | lcea apply --root .
 ```

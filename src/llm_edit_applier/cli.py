@@ -10,7 +10,7 @@ from .prompt_assets import MINIMAL_DIFF_FORMAT_SPEC, MINIMAL_DIFF_PROMPT
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        prog="llm-edit-applier",
+        prog="lcea",
         description="Apply minimal LLM edit blocks to a workspace.",
     )
     subparsers = parser.add_subparsers(dest="command", required=True)
